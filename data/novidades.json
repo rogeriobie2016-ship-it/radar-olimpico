@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-11-29",
+  "verificadoEm": "2026-11-30",
   "itens": [
+    {
+      "id": "olimpiada-da-coruja-site-220b89e0a94f",
+      "oportunidadeId": "olimpiada-da-coruja",
+      "tipo": "atualizacao",
+      "titulo": "Olimpíada da Coruja: site oficial atualizado",
+      "trecho": "Prova de 21/11/2026 · Gabarito definitivo",
+      "url": "https://mkt.estrategia.com/militares/olimpiada-da-coruja/",
+      "prazoFim": null,
+      "detectadoEm": "2026-11-30",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-de-sustentabilidade-site-d0618f8186c9",
       "oportunidadeId": "olimpiada-de-sustentabilidade",
