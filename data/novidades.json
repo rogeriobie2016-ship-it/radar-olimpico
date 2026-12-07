@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-06",
+  "verificadoEm": "2026-12-07",
   "itens": [
+    {
+      "id": "ligmat-site-b6ed982b87ef",
+      "oportunidadeId": "ligmat",
+      "tipo": "atualizacao",
+      "titulo": "LigMAT: site oficial atualizado",
+      "trecho": "LigMAT 2027 LigMAT | Olimpíada de Matemática 2027 Ir para o conteúdo Edição 2027 · Inscrições ainda não abertas",
+      "url": "https://www.ligmat.com/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-07",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-da-coruja-site-220b89e0a94f",
       "oportunidadeId": "olimpiada-da-coruja",
