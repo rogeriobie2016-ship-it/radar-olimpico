@@ -1,6 +1,30 @@
 {
-  "verificadoEm": "2026-12-07",
+  "verificadoEm": "2026-12-08",
   "itens": [
+    {
+      "id": "obc-cidadania-site-9cec63a96c5e",
+      "oportunidadeId": "obc-cidadania",
+      "tipo": "atualizacao",
+      "titulo": "OBC: site oficial atualizado",
+      "trecho": "Edição 2027 · pré-inscrições abertas Formando os cidadãos do presente",
+      "url": "https://olimpiadacidadania.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-08",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "obapo-site-20cbe2b550b1",
+      "oportunidadeId": "obapo",
+      "tipo": "atualizacao",
+      "titulo": "OBAPO: site oficial atualizado",
+      "trecho": "Inscrição agora, preparação no 1º bimestre, prova de 19 a 30 de abril e resultados em 21 de maio.",
+      "url": "https://olimpikei.com.br/obapo/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-08",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "ligmat-site-b6ed982b87ef",
       "oportunidadeId": "ligmat",
