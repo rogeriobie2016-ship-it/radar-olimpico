@@ -1,6 +1,42 @@
 {
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "itens": [
+    {
+      "id": "obc-cidadania-site-2b5a00aac56d",
+      "oportunidadeId": "obc-cidadania",
+      "tipo": "atualizacao",
+      "titulo": "OBC: site oficial atualizado",
+      "trecho": "OBC abre pré-inscrição para 2027 e amplia participação para os anos finais do Ensino Fundamental.",
+      "url": "https://olimpiadacidadania.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-10",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "obafog-site-72a1f41e7324",
+      "oportunidadeId": "obafog",
+      "tipo": "atualizacao",
+      "titulo": "OBAFOG: site oficial atualizado",
+      "trecho": "Provas e gabaritos: Seletivas ONLINE 10/12 Atualizado .",
+      "url": "https://site.oba.org.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-10",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "oba-site-72a1f41e7324",
+      "oportunidadeId": "oba",
+      "tipo": "atualizacao",
+      "titulo": "OBA: site oficial atualizado",
+      "trecho": "Provas e gabaritos: Seletivas ONLINE 10/12 Atualizado .",
+      "url": "https://site.oba.org.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-10",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "obc-cidadania-site-9cec63a96c5e",
       "oportunidadeId": "obc-cidadania",

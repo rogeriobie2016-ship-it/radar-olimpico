@@ -2,19 +2,19 @@
  "apmo": {
   "frases": [],
   "visitas": 29,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "apho": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "egoi": {
   "frases": [],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "cf-obi": {
@@ -29,28 +29,28 @@
    "0ae536c29882",
    "5fecde1e85f2"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "egmo": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ceara-cientifico": {
   "frases": [],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "fenecit": {
   "frases": [
    "229375aff47f"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ciic": {
@@ -69,38 +69,38 @@
    "5c4a1c2c48bf",
    "de644e4b9592"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "eupho": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "febrace": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "futuras-cientistas": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "imo": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "icho": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ibpho": {
@@ -111,20 +111,20 @@
  },
  "ioi": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ipho": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ibo": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "febic": {
@@ -145,25 +145,25 @@
    "106ac3cd4b61"
   ],
   "visitas": 36,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "imcho": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "mcem": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "ioaa": {
   "frases": [],
   "visitas": 1,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "milset-brasil": {
@@ -185,8 +185,8 @@
    "9442ed93e4f9",
    "e1877fc56655"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "mocica": {
@@ -195,8 +195,8 @@
    "920b5b0f6bf2",
    "9fddc013d81b"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "vanda": {
@@ -215,13 +215,15 @@
    "2ddc612292d5"
   ],
   "visitas": 36,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "oba": {
-  "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "frases": [
+   "72a1f41e7324"
+  ],
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obofe": {
@@ -232,8 +234,8 @@
    "3bbf460081d9",
    "13d1ab76a251"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obb": {
@@ -243,8 +245,8 @@
    "201ad2dc085d"
   ],
   "visitas": 34,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "http 403"
  },
  "obapo": {
   "frases": [
@@ -279,8 +281,8 @@
    "0cad629ed504"
   ],
   "visitas": 36,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "o2-oceano": {
   "frases": [
@@ -302,8 +304,8 @@
    "65c1d7417cb1",
    "65cf25911151"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obadm": {
@@ -314,8 +316,8 @@
    "15843e853c44",
    "c137386d985c"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obbs": {
@@ -335,32 +337,34 @@
    "5006100fd13a",
    "d2d46472c29c"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obafog": {
-  "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "frases": [
+   "72a1f41e7324"
+  ],
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obap": {
   "frases": [],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obrac": {
   "frases": [],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obe": {
   "frases": [],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obgp": {
@@ -446,8 +450,8 @@
    "8afc41b80188",
    "d56f6823eac4"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obi": {
@@ -460,8 +464,8 @@
    "1864e50514c4",
    "4d3214ba3323"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obecon": {
@@ -477,8 +481,8 @@
    "7213f9eb46d4",
    "a74ab2650ccb"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obf": {
@@ -524,8 +528,8 @@
    "879099a5c842",
    "561d04ab4613"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obfep": {
@@ -533,8 +537,8 @@
    "60c24d1cb38b",
    "a915c9d0d81a"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obli": {
@@ -620,8 +624,8 @@
    "5a92d98aca1c",
    "d199ebc2383b"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obmf": {
@@ -707,8 +711,8 @@
    "e8bf0ff50eac",
    "141b75017068"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obl": {
@@ -718,8 +722,8 @@
    "fb21ec2b3c52",
    "6045c01a7b8a"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obg": {
@@ -745,8 +749,8 @@
    "38b4e920cccc",
    "46b5ba9eff4c"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obm": {
@@ -754,8 +758,8 @@
    "e8040dd504d0",
    "4bed11a6a568"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obinvest": {
@@ -767,8 +771,8 @@
    "03fa366f84a7",
    "cb16484bb990"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obef": {
@@ -797,8 +801,8 @@
    "2de2359739ad",
    "cd0cd78e0dab"
   ],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obr": {
@@ -806,8 +810,8 @@
    "47683028e078",
    "7d44d0c08cc9"
   ],
-  "visitas": 31,
-  "verificadoEm": "2026-12-09",
+  "visitas": 32,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obrl": {
@@ -835,8 +839,8 @@
    "676fa0ebaace",
    "05b7ea0432c0"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obq": {
@@ -878,8 +882,8 @@
    "ab70f302b613",
    "529043a184a5"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "canguru": {
@@ -912,8 +916,8 @@
    "4363f557c6fa",
    "9948c33a7346"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obt": {
@@ -929,8 +933,8 @@
    "c486f330ea5b",
    "dc56bc0509be"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obmep-jr": {
@@ -949,7 +953,7 @@
  "oci": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "obmep": {
@@ -960,14 +964,14 @@
    "f4c3414a5b53",
    "705d7bb58a22"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ocm": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ocf": {
@@ -976,8 +980,8 @@
    "19570d618da9",
    "e2d33f5e272c"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ocef": {
@@ -990,8 +994,8 @@
    "875c222fca5e",
    "eba3370ee7d4"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ocq": {
@@ -1004,20 +1008,20 @@
    "7f13fa5eb7c2",
    "e1bfce87c347"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obsma": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oiab": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oiaq": {
@@ -1032,40 +1036,40 @@
    "b5e4c0049748",
    "cc412ef4a3ed"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oiaf": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oimc": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oii": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olaa": {
   "frases": [],
   "visitas": 23,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "http 429"
  },
  "oimsf": {
   "frases": [
    "22a5533d7f0f"
   ],
-  "visitas": 33,
-  "verificadoEm": "2026-12-09",
+  "visitas": 34,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onda": {
@@ -1075,20 +1079,20 @@
    "54c43d6763a1",
    "f4c65b3e8ad4"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "mandacaru": {
   "frases": [],
   "visitas": 36,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "one": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "nao-html"
  },
  "onee": {
@@ -1104,15 +1108,15 @@
    "0f9f07415810"
   ],
   "visitas": 36,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "onc": {
   "frases": [
    "7fd317e2edfa"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onfil": {
@@ -1123,8 +1127,8 @@
    "fa80e6d97595",
    "b90f2dd5fee8"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onad": {
@@ -1191,9 +1195,9 @@
    "94a86187ea07",
    "2c27078b4327"
   ],
-  "visitas": 27,
-  "verificadoEm": "2026-12-09",
-  "situacao": "falhou"
+  "visitas": 28,
+  "verificadoEm": "2026-12-10",
+  "situacao": "ok"
  },
  "onano": {
   "frases": [
@@ -1204,8 +1208,8 @@
    "0f720b34112c",
    "bfe991a6114d"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onia": {
@@ -1235,20 +1239,20 @@
    "0b150d49f489",
    "73b23b30d138"
   ],
-  "visitas": 32,
-  "verificadoEm": "2026-12-09",
-  "situacao": "falhou"
+  "visitas": 33,
+  "verificadoEm": "2026-12-10",
+  "situacao": "ok"
  },
  "onsc": {
   "frases": [],
-  "visitas": 33,
-  "verificadoEm": "2026-12-09",
+  "visitas": 34,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onhb-a": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 503"
  },
  "quimeninas": {
@@ -1306,14 +1310,14 @@
    "01d87018e206",
    "b12ecba0a45c"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onhb": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 503"
  },
  "oche": {
@@ -1338,27 +1342,27 @@
    "327ee5ce7b20",
    "7a0207366edb"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ia-aplicada": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "opm": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "omaio": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
-  "situacao": "http 404"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "gepemac": {
   "frases": [
@@ -1366,8 +1370,8 @@
    "0336e90dcbcd",
    "eaafc383b9e3"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olp": {
@@ -1391,8 +1395,8 @@
    "50428a1fe8e0",
    "236342eb67fd"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-de-literatura": {
@@ -1408,16 +1412,16 @@
    "57b9f0066b1f",
    "ad5e0ca2f2e1"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "omerj": {
   "frases": [
    "806169ca3831"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-de-portugues": {
@@ -1425,8 +1429,8 @@
    "fc4b6ade4d79",
    "6617fbdf917a"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "omu": {
@@ -1437,8 +1441,8 @@
    "70cc4e95e569",
    "b46964201b6f"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "omifce": {
@@ -1461,20 +1465,20 @@
    "c7f76601ab60",
    "0128b156975a"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "omrn": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "oscear": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olitef": {
@@ -1488,14 +1492,14 @@
    "63173682f2b2",
    "93c1c586d458"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "premio-criativos": {
   "frases": [],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oqep": {
@@ -1509,8 +1513,8 @@
    "1621b004309c",
    "6c8b9ce8e35b"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tnbio": {
@@ -1596,8 +1600,8 @@
    "ed27bbbfcd02",
    "e86996d88b7f"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tbc": {
@@ -1683,22 +1687,22 @@
    "e1a054de93f8",
    "3ed315eb6ae4"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "restaura-natureza": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "tm2": {
   "frases": [
    "471e2dae0bd8"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tfm": {
@@ -1712,8 +1716,8 @@
    "f4fd4c416321",
    "4bb705ae3d8a"
   ],
-  "visitas": 37,
-  "verificadoEm": "2026-12-09",
+  "visitas": 38,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ocerq": {
@@ -1727,13 +1731,13 @@
    "c87964bcbabe"
   ],
   "visitas": 18,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "oim": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "olimpiada-da-coruja": {
@@ -1807,8 +1811,8 @@
    "60b60447a335",
    "e5fd05678ae6"
   ],
-  "visitas": 36,
-  "verificadoEm": "2026-12-09",
+  "visitas": 37,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "dialogos-brazil-conference": {
@@ -1821,50 +1825,50 @@
    "b7c8af4c03ee",
    "8662d306a159"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "uwc-brasil": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "robots"
  },
  "yale-young-global-scholars": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "rise-for-the-world": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "rotary-youth-exchange": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 429"
  },
  "jovens-embaixadores": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "regeneron-isef": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "breakthrough-junior-challenge": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "afs-global-stem-academies": {
@@ -1886,64 +1890,64 @@
    "2405b8dbecdf",
    "63498e253287"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "diamond-challenge": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "earth-prize": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "conrad-challenge": {
   "frases": [],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "technovation": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "nasa-space-apps": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "falhou"
  },
  "fao-concurso-cartazes": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "beamline-for-schools": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "nuca-unicef": {
   "frases": [
    "a21882f7dbe1"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "blue-planet-awareness": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "prep-estudar-fora": {
@@ -1967,26 +1971,26 @@
    "9243e68bb146",
    "d641e7903091"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "mext-graduacao": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "turkiye-burslari-graduacao": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "estudar-fora-ceara": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "stockholm-junior-water-prize": {
@@ -1994,8 +1998,8 @@
    "97fe8e0d4681",
    "89d5b75a4c0e"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obict": {
@@ -2046,14 +2050,14 @@
    "a2ff47f61ac2",
    "200890298039"
   ],
-  "visitas": 30,
-  "verificadoEm": "2026-12-09",
+  "visitas": 31,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "gks-graduacao": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obho": {
@@ -2066,8 +2070,8 @@
    "d3c3543ad71b",
    "da4a2dc67d7f"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ona": {
@@ -2079,8 +2083,8 @@
    "45bb6bf8b47f",
    "a8cb2c922172"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obc-cidadania": {
@@ -2106,6 +2110,7 @@
    "03bf555827b3",
    "34beeeb9f8fa",
    "0aeb17feee23",
+   "2b5a00aac56d",
    "e10c1cea2090",
    "3a76f5eb1925",
    "982dadddd043",
@@ -2123,8 +2128,8 @@
    "50e1b4663c40",
    "e549bc1a6048"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obs-sociologia": {
@@ -2143,16 +2148,16 @@
    "957b6b666a1c"
   ],
   "visitas": 34,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "obn": {
   "frases": [
    "2cc1d05c2a0e",
    "5538342900f1"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-de-ingles": {
@@ -2163,8 +2168,8 @@
    "54e1b333923f",
    "33de26f31cc0"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obqjr": {
@@ -2202,8 +2207,8 @@
    "c910e4273636",
    "de68fe9d577c"
   ],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obbiotec": {
@@ -2224,8 +2229,8 @@
    "60996c20f97d",
    "69ab5c812dd9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "the-big-challenge": {
@@ -2233,8 +2238,8 @@
    "112f6f57fe9b",
    "87447429de29"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "concurso-cartas-upu": {
@@ -2244,8 +2249,8 @@
    "23dab823a26c",
    "64b71d6e505b"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "concurso-cartas": {
@@ -2255,8 +2260,8 @@
    "23dab823a26c",
    "64b71d6e505b"
   ],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "vitalis": {
@@ -2282,8 +2287,8 @@
    "ffde342993d0",
    "bc9c5290e209"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-de-sustentabilidade": {
@@ -2296,8 +2301,8 @@
    "05ade067143a",
    "7754cc8baa3c"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-do-bem-publico": {
@@ -2322,8 +2327,8 @@
    "5d603b5b7785",
    "67627155d769"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obmed": {
@@ -2355,15 +2360,15 @@
    "bf8c2e9eb605"
   ],
   "visitas": 34,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "cdr-cgu": {
   "frases": [
    "c96ee1608bdd"
   ],
-  "visitas": 27,
-  "verificadoEm": "2026-12-09",
+  "visitas": 28,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "op-be-a-ba": {
@@ -2372,16 +2377,16 @@
    "fc4b6ade4d79",
    "6617fbdf917a"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboart": {
   "frases": [
    "1c201810e48f"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "bebras": {
@@ -2403,8 +2408,8 @@
    "14f44e565d05",
    "1984024c9634"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obe-empreendedorismo": {
@@ -2428,13 +2433,13 @@
    "b212b3c8319f"
   ],
   "visitas": 34,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "jovem-senador": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "maratona-tech": {
@@ -2444,8 +2449,8 @@
    "514791e6b682",
    "32d9a1cbb853"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tfc": {
@@ -2457,8 +2462,8 @@
    "b9de4094c292",
    "9e12abecb700"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obs-saber": {
@@ -2470,14 +2475,14 @@
    "66f2336450ec",
    "788a6f7a91f6"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "first-lego-league": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ligmat": {
@@ -2497,24 +2502,24 @@
    "313120cb762e",
    "c95a84ff8b6e"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "jacob-palis-jr": {
   "frases": [
    "8c7ac691c426"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "cbr": {
   "frases": [
    "5cb51610d28a"
   ],
-  "visitas": 29,
-  "verificadoEm": "2026-12-09",
+  "visitas": 30,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ong-globalizacao": {
@@ -2540,8 +2545,8 @@
    "6a6e9996fd82",
    "3fec38fd81d4"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "ompd": {
@@ -2549,21 +2554,21 @@
    "35cc1a61252d",
    "522b36896dbc"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tbr": {
   "frases": [],
   "visitas": 0,
-  "verificadoEm": "2026-12-09",
+  "verificadoEm": "2026-12-10",
   "situacao": "http 403"
  },
  "titas-da-matematica": {
   "frases": [],
   "visitas": 34,
-  "verificadoEm": "2026-12-09",
-  "situacao": "ok"
+  "verificadoEm": "2026-12-10",
+  "situacao": "falhou"
  },
  "iypt-brasil": {
   "frases": [
@@ -2572,8 +2577,8 @@
    "4273c27367e2",
    "df2e11264745"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-itabirana": {
@@ -2587,8 +2592,8 @@
    "b95a3b7caded",
    "019e11e6a9d7"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tjr": {
@@ -2596,8 +2601,8 @@
    "dbc927b88812",
    "c3f7f7bb7541"
   ],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "tvq": {
@@ -2606,14 +2611,14 @@
    "5022ed9ae957",
    "47a12c6434cf"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "olimpiada-mirim": {
   "frases": [],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "camaleao-quimica": {
@@ -2624,8 +2629,8 @@
    "a9542fbf352c",
    "ff72a23dfeec"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obsat": {
@@ -2633,8 +2638,8 @@
    "2a200a0ca2a4",
    "1a1a21eaebff"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "onneq": {
@@ -2647,8 +2652,8 @@
    "da96f10a1704",
    "8dbb3b0060b1"
   ],
-  "visitas": 34,
-  "verificadoEm": "2026-12-09",
+  "visitas": 35,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboa": {
@@ -2658,8 +2663,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obob": {
@@ -2669,8 +2674,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "mostratec": {
@@ -2680,8 +2685,8 @@
    "ab800569501f",
    "ca1414ace6ef"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboc": {
@@ -2691,8 +2696,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboecon": {
@@ -2703,8 +2708,8 @@
    "300e80b8e1fc",
    "3669639fe870"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboch": {
@@ -2713,8 +2718,8 @@
    "64804eb1dd3a",
    "f0b49eba9862"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obof": {
@@ -2724,8 +2729,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboi": {
@@ -2736,8 +2741,8 @@
    "f0b49eba9862",
    "26db9eb166e4"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboia": {
@@ -2748,8 +2753,8 @@
    "6d51bfc75701",
    "309fad70d613"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obol": {
@@ -2761,8 +2766,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obom": {
@@ -2772,8 +2777,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obor": {
@@ -2785,8 +2790,8 @@
    "acd23b13ca69",
    "5e1477c83d13"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "oboq": {
@@ -2796,8 +2801,8 @@
    "f0b49eba9862",
    "3bbf460081d9"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obofog": {
@@ -2805,14 +2810,14 @@
    "e7a421540991",
    "63ee3579cd46"
   ],
-  "visitas": 35,
-  "verificadoEm": "2026-12-09",
+  "visitas": 36,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  },
  "obc-ciencias": {
   "frases": [],
-  "visitas": 26,
-  "verificadoEm": "2026-12-09",
+  "visitas": 27,
+  "verificadoEm": "2026-12-10",
   "situacao": "ok"
  }
 }
