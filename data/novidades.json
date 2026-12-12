@@ -1,6 +1,30 @@
 {
-  "verificadoEm": "2026-12-10",
+  "verificadoEm": "2026-12-11",
   "itens": [
+    {
+      "id": "olimpiada-da-coruja-site-7a398fae31be",
+      "oportunidadeId": "olimpiada-da-coruja",
+      "tipo": "atualizacao",
+      "titulo": "Olimpíada da Coruja: site oficial atualizado",
+      "trecho": "Para o endereço informado na inscrição, conforme o regulamento",
+      "url": "https://mkt.estrategia.com/militares/olimpiada-da-coruja/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-11",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "onad-site-9a0563027dfe",
+      "oportunidadeId": "onad",
+      "tipo": "atualizacao",
+      "titulo": "ONAD: site oficial atualizado",
+      "trecho": "III ONAD: NOVO PRAZO PARA A DIVULGAÇÃO DOS RESULTADOS DA 4ª FASE .",
+      "url": "https://www.onad.com.br/ONADBRASIL/index.html",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-11",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "obc-cidadania-site-2b5a00aac56d",
       "oportunidadeId": "obc-cidadania",
