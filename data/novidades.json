@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-13",
+  "verificadoEm": "2026-12-15",
   "itens": [
+    {
+      "id": "obl-site-4abdefb6ea42",
+      "oportunidadeId": "obl",
+      "tipo": "atualizacao",
+      "titulo": "OBL: site oficial atualizado",
+      "trecho": "REGULAMENTO TORNEIO ANDREI ZALIZNIAK PROVA GABARITO PREMIADOS",
+      "url": "https://obling.org/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-15",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-da-coruja-site-7a398fae31be",
       "oportunidadeId": "olimpiada-da-coruja",
