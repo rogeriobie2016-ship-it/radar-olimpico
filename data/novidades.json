@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-15",
+  "verificadoEm": "2026-12-16",
   "itens": [
+    {
+      "id": "olimpiada-de-literatura-site-5de1bccfcca5",
+      "oportunidadeId": "olimpiada-de-literatura",
+      "tipo": "atualizacao",
+      "titulo": "OL: site oficial atualizado",
+      "trecho": "1º Período de Inscrição.Taxa para as inscrições individuais efetuadas neste período: R$ 28",
+      "url": "https://www.olimpiadadeliteratura.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-16",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "obl-site-4abdefb6ea42",
       "oportunidadeId": "obl",
