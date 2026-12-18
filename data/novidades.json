@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-17",
+  "verificadoEm": "2026-12-18",
   "itens": [
+    {
+      "id": "olimpiada-da-coruja-site-f6aa2da7a49c",
+      "oportunidadeId": "olimpiada-da-coruja",
+      "tipo": "atualizacao",
+      "titulo": "Olimpíada da Coruja: site oficial atualizado",
+      "trecho": "27 medalhas de ouro, 48 de prata e 65 de bronze Listas por nível e medalha, em ordem alfabética, com o local de prova de cada estudante",
+      "url": "https://mkt.estrategia.com/militares/olimpiada-da-coruja/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-18",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-de-literatura-site-5de1bccfcca5",
       "oportunidadeId": "olimpiada-de-literatura",
