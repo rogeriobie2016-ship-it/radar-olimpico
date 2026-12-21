@@ -1,6 +1,42 @@
 {
-  "verificadoEm": "2026-12-20",
+  "verificadoEm": "2026-12-21",
   "itens": [
+    {
+      "id": "ong-globalizacao-site-02305e80b760",
+      "oportunidadeId": "ong-globalizacao",
+      "tipo": "atualizacao",
+      "titulo": "ONG: site oficial atualizado",
+      "trecho": "Provas pensadas para avaliar raciocínio, não memorização",
+      "url": "https://www.diplomun.com/ong.html",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-21",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "obc-cidadania-prazo-2027-08-01",
+      "oportunidadeId": "obc-cidadania",
+      "tipo": "prazo",
+      "titulo": "OBC: inscrições até 01/08/2027",
+      "trecho": "07 Até quando posso inscrever minha equipe? + As inscrições da OBC 2027 vão de 3 de fevereiro a 1º de agosto de 2027.",
+      "url": "https://olimpiadacidadania.com.br/",
+      "prazoFim": "2027-08-01",
+      "detectadoEm": "2026-12-21",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "mocica-site-afd9283fe501",
+      "oportunidadeId": "mocica",
+      "tipo": "atualizacao",
+      "titulo": "MOCICA: site oficial atualizado",
+      "trecho": "Edital 2027 Edital 2024 --> Inscrições",
+      "url": "https://mocica.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-21",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-da-coruja-site-f6aa2da7a49c",
       "oportunidadeId": "olimpiada-da-coruja",
