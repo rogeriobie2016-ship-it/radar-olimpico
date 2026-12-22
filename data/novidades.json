@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-21",
+  "verificadoEm": "2026-12-22",
   "itens": [
+    {
+      "id": "ong-globalizacao-site-bb79e3f77fee",
+      "oportunidadeId": "ong-globalizacao",
+      "tipo": "atualizacao",
+      "titulo": "ONG: site oficial atualizado",
+      "trecho": "Quais inscrições estão abertas?",
+      "url": "https://www.diplomun.com/ong.html",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-22",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "ong-globalizacao-site-02305e80b760",
       "oportunidadeId": "ong-globalizacao",
