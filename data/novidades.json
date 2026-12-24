@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-23",
+  "verificadoEm": "2026-12-24",
   "itens": [
+    {
+      "id": "olimpiada-itabirana-site-0a955eadab9e",
+      "oportunidadeId": "olimpiada-itabirana",
+      "tipo": "atualizacao",
+      "titulo": "OIM: site oficial atualizado",
+      "trecho": "FEV Abertura das inscrições para escolas.",
+      "url": "https://olimpiadaitabirana.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-24",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "ong-globalizacao-site-bb79e3f77fee",
       "oportunidadeId": "ong-globalizacao",
