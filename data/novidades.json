@@ -1,6 +1,30 @@
 {
-  "verificadoEm": "2026-12-27",
+  "verificadoEm": "2026-12-28",
   "itens": [
+    {
+      "id": "olimpiada-itabirana-site-13bc8b5bcb4c",
+      "oportunidadeId": "olimpiada-itabirana",
+      "tipo": "atualizacao",
+      "titulo": "OIM: site oficial atualizado",
+      "trecho": "Faça sua inscrição → Conheça a OIM →",
+      "url": "https://olimpiadaitabirana.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-28",
+      "origem": "monitor",
+      "verificado": false
+    },
+    {
+      "id": "obho-site-9403246a1ec5",
+      "oportunidadeId": "obho",
+      "tipo": "atualizacao",
+      "titulo": "OBHO: site oficial atualizado",
+      "trecho": "Inscrições abertas até 9 de abril de 2027",
+      "url": "https://sites.google.com/view/obhonline",
+      "prazoFim": null,
+      "detectadoEm": "2026-12-28",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "olimpiada-itabirana-site-0a955eadab9e",
       "oportunidadeId": "olimpiada-itabirana",
