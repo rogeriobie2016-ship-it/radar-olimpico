@@ -1,6 +1,18 @@
 {
-  "verificadoEm": "2026-12-31",
+  "verificadoEm": "2027-01-01",
   "itens": [
+    {
+      "id": "olimpiada-itabirana-site-d43b447c5365",
+      "oportunidadeId": "olimpiada-itabirana",
+      "tipo": "atualizacao",
+      "titulo": "OIM: site oficial atualizado",
+      "trecho": "Cronograma em atualização",
+      "url": "https://olimpiadaitabirana.com.br/",
+      "prazoFim": null,
+      "detectadoEm": "2027-01-01",
+      "origem": "monitor",
+      "verificado": false
+    },
     {
       "id": "obf-site-31fed070d7c7",
       "oportunidadeId": "obf",
